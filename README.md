@@ -1,3 +1,6 @@
+> **Renamed to Proof Rosetta:** This project has moved to [**`electronjoe/causal-bandits-error-control-proof-rosetta`**](https://github.com/electronjoe/causal-bandits-error-control-proof-rosetta) and its live interactive site is now hosted at [**`https://electronjoe.github.io/causal-bandits-error-control-proof-rosetta/`**](https://electronjoe.github.io/causal-bandits-error-control-proof-rosetta/).  
+> This repository is retained as a public archive copy so previously shared links continue to work; the old GitHub Pages URL automatically redirects to the new Proof Rosetta site.
+
 # Proof Atlas: *Asymmetric Graph Error Control with Low Complexity in Causal Bandits*
 
 [![Verify Lean claims](https://github.com/electronjoe/causal_bandits_error_control_proof_atlas/actions/workflows/verify-lean.yml/badge.svg)](https://github.com/electronjoe/causal_bandits_error_control_proof_atlas/actions/workflows/verify-lean.yml)
